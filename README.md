@@ -1,6 +1,7 @@
 # Hi, I'm Chaeyoung 👋  
 
 - 🏫 **Sookmyung Women's University, Dept. Computer Science** (2023.03 - )
+- 🎓 **SKT FLY AI Challenger** 10th, SK Telecom (2026.12 - )
 - 🎓 **26-27 GDGoC Sookmyung** 7th Team Member, Google Developer Groups on Campus (2026.09 - )
 - 🎓 **2026-2 SW중심대학 산학협력프로젝트** Undergraduate Researcher, HaiP (2026.09 - 2026.11)
 - 🎓 **COTATO** 13th Backend Developer, University IT Development Club (2026.03 - 2026.08)
